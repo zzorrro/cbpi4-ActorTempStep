@@ -4,7 +4,7 @@ setup(
     name='cbpi4-ActorTempStep',
     version='1.0.0',
     description='CBPI4 plugin: Actor control step triggered by temperature with optional delay',
-    author='Sammy Brewery',
+    author='zzorrro',
     author_email='',
     url='https://github.com/zzorrro/cbpi4-ActorTempStep',
     license='MIT',
